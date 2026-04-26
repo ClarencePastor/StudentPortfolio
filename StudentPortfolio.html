@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Portfolio</title>
+  <style>
+
+    /* ── PAGE BACKGROUND & TEXT ── */
+    body {
+      background-color: #111111;
+      color: #e0e0e0;
+      font-family: Georgia, serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    /* ── TOP NAVIGATION BAR ── */
+    nav {
+      background-color: #1e1e1e;
+      padding: 16px 32px;
+      text-align: center;
+      border-bottom: 1px solid #333;
+    }
+
+    nav a {
+      color: #aaaaaa;
+      text-decoration: none;
+      margin: 0 16px;
+      font-size: 1rem;
+    }
+
+    nav a:hover {
+      color: #ffffff;
+      text-decoration: underline;
+    }
+
+    /* ── EACH SECTION ── */
+    section {
+      max-width: 700px;
+      margin: 60px auto;
+      padding: 0 24px;
+    }
+
+    /* ── HEADINGS ── */
+    h1 {
+      font-size: 2.8rem;
+      color: #ffffff;
+      margin-bottom: 8px;
+    }
+
+    h2 {
+      font-size: 1.8rem;
+      color: #ffffff;
+      border-bottom: 2px solid #333333;
+      padding-bottom: 8px;
+      margin-bottom: 20px;
+    }
+
+    /* ── PARAGRAPH TEXT ── */
+    p {
+      font-size: 1rem;
+      line-height: 1.8;
+      color: #bbbbbb;
+    }
+
+    /* ── SKILLS LIST ── */
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    ul li {
+      background-color: #1e1e1e;
+      border: 1px solid #333333;
+      border-radius: 10px;
+      padding: 12px 18px;
+      margin-bottom: 10px;
+      font-size: 0.95rem;
+      color: #cccccc;
+    }
+
+    /* ── PROJECT CARDS ── */
+    .card {
+      background-color: #1a1a1a;
+      border: 1px solid #333333;
+      border-radius: 12px;
+      padding: 24px;
+      margin-bottom: 20px;
+    }
+
+    .card h3 {
+      color: #ffffff;
+      margin-top: 0;
+    }
+
+    .card p {
+      color: #aaaaaa;
+    }
+
+    /* ── BUTTON ── */
+    .button {
+      display: inline-block;
+      background-color: #333333;
+      color: #ffffff;
+      padding: 12px 28px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-size: 0.95rem;
+      margin-top: 10px;
+    }
+
+    .button:hover {
+      background-color: #555555;
+      color: white;
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      text-align: center;
+      padding: 24px;
+      background-color: #1e1e1e;
+      color: #666666;
+      font-size: 0.85rem;
+      margin-top: 60px;
+      border-top: 1px solid #333;
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- HERO / GREETING -->
+  <section id="home">
+    <h1>Hi, I'm Clarence!</h1>
+    <p>Welcome to my personal portfolio. I'm a student who loves learning to code and building things with creativity and passion.</p>
+    <a href="#projects" class="button">See My Work</a>
+  </section>
+
+  <!-- ABOUT ME -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      Hello! I'm a student currently learning programming and web development.
+      I enjoy creating projects that combine logic and design.
+      When I'm not coding, I love Playing games and exploring new ideas.
+    </p>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <ul>
+      <li>🌐 HTML & CSS</li>
+      <li>☕ Java (Swing GUI)</li>
+      <li>🐙 GitHub</li>
+      <li>🎨 UI Design</li>
+      <li>✨ Problem Solving</li>
+    </ul>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <h2>Projects</h2>
+
+    <div class="card">
+      <h3>Electricity Bill Calculator</h3>
+      <p>A Java Swing GUI app that computes electricity bills and prints a receipt based on user input.</p>
+    </div>
+
+    <div class="card">
+      <h3>Number Guessing Game</h3>
+      <p>A Java Swing game where users guess a random number with hints and attempt tracking.</p>
+    </div>
+
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Feel free to reach out — I'd love to connect!</p>
+    <a href="mailto:cldi.pastor.au@phinmaed.com" class="button">✉️ Email Me</a>
+    <a href="https://github.com/ClarencePastor" class="button">🐙 GitHub</a>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    Made by Clarence · 2026
+  </footer>
+
+</body>
+</html>
